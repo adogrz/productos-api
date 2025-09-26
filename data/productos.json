@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Gamer",
+    "categoria": "Tecnología",
+    "precio": 1500,
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico",
+    "categoria": "Accesorios",
+    "precio": 120,
+    "stock": 30
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor 4K",
+    "categoria": "Tecnología",
+    "precio": 750,
+    "stock": 20
+  },
+  {
+    "id": 4,
+    "nombre": "Mouse Logitech",
+    "categoria": "Accesorios",
+    "precio": 21,
+    "stock": 26
+  }
+]
